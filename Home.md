@@ -31,3 +31,4 @@
 1. [RAM64](https://github.com/4YCAaaa/co111a/wiki/RAM64)
 1. [RAM512](https://github.com/4YCAaaa/co111a/wiki/RAM512)
 1. [RAM4K](https://github.com/4YCAaaa/co111a/wiki/RAM4K)
+1. [RAM16K](https://github.com/4YCAaaa/co111a/wiki/RAM16K)
