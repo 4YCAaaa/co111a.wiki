@@ -40,6 +40,7 @@
 1. [Fill](https://github.com/4YCAaaa/co111a/wiki/Fill)
 
 ***
-* Chp5
+* Chp5 - 2022/12/10 Sat. Done
 1. [Memory](https://github.com/4YCAaaa/co111a/wiki/Memory)
 1. [CPU](https://github.com/4YCAaaa/co111a/wiki/CPU)
+1. [Computer](https://github.com/4YCAaaa/co111a/wiki/Computer)
