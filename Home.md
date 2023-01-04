@@ -25,4 +25,5 @@
 
 ***
 * Chp3
-[Bit](https://github.com/4YCAaaa/co111a/wiki/Bit)
+1. [Bit](https://github.com/4YCAaaa/co111a/wiki/Bit)
+1. [Register](https://github.com/4YCAaaa/co111a/wiki/Register)
