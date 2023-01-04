@@ -9,3 +9,4 @@ Welcome to the co111a wiki!
 1. [DMux](https://github.com/4YCAaaa/co111a/wiki/DMux)
 1. [Not16](https://github.com/4YCAaaa/co111a/wiki/Not16)
 1. [And16](https://github.com/4YCAaaa/co111a/wiki/And16)
+1. [Or16](https://github.com/4YCAaaa/co111a/wiki/Or16)
