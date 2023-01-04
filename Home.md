@@ -17,3 +17,4 @@
 
 ***
 * Chp2
+1. [HalfAdder](https://github.com/4YCAaaa/co111a/wiki/HalfAdder)
