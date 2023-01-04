@@ -1,6 +1,6 @@
 * Or gate:
 * out = 1 if (a == 1 or b == 1)
-*       0 otherwise
+* 0 otherwise
 ```
 CHIP Or {
     IN a, b;
