@@ -29,3 +29,4 @@
 1. [Register](https://github.com/4YCAaaa/co111a/wiki/Register)
 1. [RAM8](https://github.com/4YCAaaa/co111a/wiki/RAM8)
 1. [RAM64](https://github.com/4YCAaaa/co111a/wiki/RAM64)
+1. [RAM512](https://github.com/4YCAaaa/co111a/wiki/RAM512)
