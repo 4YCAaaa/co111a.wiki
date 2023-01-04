@@ -16,9 +16,12 @@
 1. [DMux8Way](https://github.com/4YCAaaa/co111a/wiki/DMux8Way)
 
 ***
-* Chp2
+* Chp2 - 2022/10/10 Mon. Done
 1. [HalfAdder](https://github.com/4YCAaaa/co111a/wiki/HalfAdder)
 1. [FullAdder](https://github.com/4YCAaaa/co111a/wiki/FullAdder)
 1. [Add16](https://github.com/4YCAaaa/co111a/wiki/Add16)
 1. [Arithmetic-Logic-Unit](https://github.com/4YCAaaa/co111a/wiki/Arithmetic-Logic-Unit)
 1. [Inc16](https://github.com/4YCAaaa/co111a/wiki/Inc16)
+
+***
+* Chp3
