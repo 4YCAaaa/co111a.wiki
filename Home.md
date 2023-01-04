@@ -15,3 +15,4 @@ Welcome to the co111a wiki!
 1. [Mux4Way16](https://github.com/4YCAaaa/co111a/wiki/Mux4Way16)
 1. [Mux8Way16](https://github.com/4YCAaaa/co111a/wiki/Mux8Way16)
 1. [DMux4Way](https://github.com/4YCAaaa/co111a/wiki/DMux4Way)
+1. [DMux8Way](https://github.com/4YCAaaa/co111a/wiki/DMux8Way)
