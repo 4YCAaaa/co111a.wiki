@@ -11,3 +11,4 @@ Welcome to the co111a wiki!
 1. [And16](https://github.com/4YCAaaa/co111a/wiki/And16)
 1. [Or16](https://github.com/4YCAaaa/co111a/wiki/Or16)
 1. [Mux16](https://github.com/4YCAaaa/co111a/wiki/Mux16)
+1. [Or8Way](https://github.com/4YCAaaa/co111a/wiki/Or8Way)
