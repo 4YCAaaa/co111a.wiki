@@ -1,6 +1,4 @@
-Welcome to the co111a wiki!
-
-
+* Chp1-2022/09/22 Thurs. Done
 1. [Not-gate](https://github.com/4YCAaaa/co111a/wiki/Not-gate)
 1. [And-gate](https://github.com/4YCAaaa/co111a/wiki/And-gate)
 1. [Or-gate](https://github.com/4YCAaaa/co111a/wiki/Or-gate)
@@ -16,3 +14,6 @@ Welcome to the co111a wiki!
 1. [Mux8Way16](https://github.com/4YCAaaa/co111a/wiki/Mux8Way16)
 1. [DMux4Way](https://github.com/4YCAaaa/co111a/wiki/DMux4Way)
 1. [DMux8Way](https://github.com/4YCAaaa/co111a/wiki/DMux8Way)
+
+***
+* Chp2
