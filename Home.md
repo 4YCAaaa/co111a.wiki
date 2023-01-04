@@ -24,7 +24,7 @@
 1. [Inc16](https://github.com/4YCAaaa/co111a/wiki/Inc16)
 
 ***
-* Chp3
+* Chp3 - 2022/10/31 Mon. Done
 1. [Bit](https://github.com/4YCAaaa/co111a/wiki/Bit)
 1. [Register](https://github.com/4YCAaaa/co111a/wiki/Register)
 1. [RAM8](https://github.com/4YCAaaa/co111a/wiki/RAM8)
