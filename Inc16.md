@@ -1,0 +1,12 @@
+* 16-bit incrementer:
+* out = in + 1 (arithmetic addition)//in+0000000000000001
+```
+CHIP Inc16 {
+    IN in[16];
+    OUT out[16];
+
+    PARTS:
+   // Put you code here:
+   Add16(a=in,b[0]=true,out=out);
+}
+```
