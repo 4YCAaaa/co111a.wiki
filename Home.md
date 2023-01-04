@@ -42,3 +42,4 @@
 ***
 * Chp5
 1. [Memory](https://github.com/4YCAaaa/co111a/wiki/Memory)
+1. [CPU](https://github.com/4YCAaaa/co111a/wiki/CPU)
