@@ -6,4 +6,5 @@ Welcome to the co111a wiki!
 1. [Or-gate](https://github.com/4YCAaaa/co111a/wiki/Or-gate)
 1. [Exclusive-or-gate](https://github.com/4YCAaaa/co111a/wiki/Exclusive-or-gate)
 1. [Mux](https://github.com/4YCAaaa/co111a/wiki/Mux)
+1. [DMux](https://github.com/4YCAaaa/co111a/wiki/DMux)
 1. 
