@@ -1,3 +1,4 @@
+# The Report is @ [Computer Strcture Final Report](https://hackmd.io/@44YCAaaa/S1UVfaUxi) 
 * Chp1 - 2022/09/22 Thurs. Done
 1. [Not-gate](https://github.com/4YCAaaa/co111a/wiki/Not-gate)
 1. [And-gate](https://github.com/4YCAaaa/co111a/wiki/And-gate)
